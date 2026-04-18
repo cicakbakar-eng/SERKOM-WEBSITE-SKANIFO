@@ -1,0 +1,48 @@
+        :root {
+            --hero-overlay: rgba(10, 40, 60, 0.65);
+            --box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            --border-radius: 12px;
+        }
+
+        .hero {
+            height: 100vh;
+            background:
+                linear-gradient(var(--hero-overlay), var(--hero-overlay)),
+                url('../asset/SKANIFO.jpeg') center / cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero__text {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            padding: 30px;
+            border-radius: var(--border-radius);
+        }
+
+        .guestbook {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .card-box {
+            background: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            height: 100%;
+        }
+
+        .message-list {
+            height: 300px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .message-item {
+            margin-bottom: 15px;
+        }
