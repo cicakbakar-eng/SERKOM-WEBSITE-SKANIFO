@@ -37,7 +37,7 @@ if (!isset($_SESSION['login'])) {
 
         <div class="d-flex justify-content-between align-items-center mb-4">
             <h2>Dashboard TU - SKANIFO</h2>
-            <a href="../SERKOM/proses/proses_logout.php" class="btn btn-danger">Logout</a>
+            <a href="proses/proses_logout.php" class="btn btn-danger">Logout</a>
         </div>
 
         <div class="row g-4">
